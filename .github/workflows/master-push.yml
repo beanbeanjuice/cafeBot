@@ -78,7 +78,7 @@ jobs:
     steps:
       -
         name: Update Version Number and Release to GitHub
-        uses: googleapis/release-please-action@v4
+        uses: googleapis/release-please-action@v5
         with:
           token: ${{ secrets.PERSONAL_PAT }}
           manifest-file: .github/.release-please-manifest.json
