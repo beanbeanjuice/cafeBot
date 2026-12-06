@@ -1,9 +1,8 @@
 name: Add Labels to PR
 
 on:
-  pull_request_target:
+  pull_request:
     types: [ opened, edited, reopened, synchronize ]
-    branches-ignore: [ 'release-please**', 'dependabot/**' ]
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
@@ -15,7 +14,7 @@ permissions:
 
 jobs:
   remove-labels:
-    if: ${{ !startsWith(github.head_ref, 'dependabot/') && !startsWith(github.head_ref, 'release-please') }}
+    if: ${{ github.event.pull_request.head.repo.full_name == github.repository && !startsWith(github.head_ref, 'dependabot/') && !startsWith(github.head_ref, 'release-please') }}
     name: Remove Labels
     runs-on: ubuntu-latest
     permissions:
@@ -54,15 +53,15 @@ jobs:
           LABELS_TO_REMOVE: ${{ steps.get_labels.outputs.labels }}
 
   set-type:
+    if: ${{ github.event.pull_request.head.repo.full_name == github.repository && !startsWith(github.head_ref, 'dependabot/') && !startsWith(github.head_ref, 'release-please') }}
     needs: [remove-labels]
     name: Label PR Type
-    if: ${{ !startsWith(github.head_ref, 'dependabot/') && !startsWith(github.head_ref, 'release-please') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/labeler@v6
 
   set-size:
-    if: ${{ !startsWith(github.head_ref, 'dependabot/') && !startsWith(github.head_ref, 'release-please') }}
+    if: ${{ github.event.pull_request.head.repo.full_name == github.repository && !startsWith(github.head_ref, 'dependabot/') && !startsWith(github.head_ref, 'release-please') }}
     name: Label PR Size
     permissions:
       pull-requests: write
