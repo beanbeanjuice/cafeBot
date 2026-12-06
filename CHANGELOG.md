@@ -1,5 +1,24 @@
 # Changelog
 
+## [4.7.0](https://github.com/beanbeanjuice/cafeBot/compare/v4.6.4...v4.7.0) (2026-12-06)
+
+
+### Features
+
+* [GH-0837] Update Dependencies YML ([#838](https://github.com/beanbeanjuice/cafeBot/issues/838)) ([22a9892](https://github.com/beanbeanjuice/cafeBot/commit/22a989251df943a72f240296adc594aede312ac1))
+
+
+### Bug Fixes
+
+* [GH-0845] GitHub Workflows Update ([#846](https://github.com/beanbeanjuice/cafeBot/issues/846)) ([9c899a2](https://github.com/beanbeanjuice/cafeBot/commit/9c899a256d208718e3586b672ee5891729c1d4e5))
+* **deps:** bump actions/checkout from 6 to 7 ([#840](https://github.com/beanbeanjuice/cafeBot/issues/840)) ([d18d568](https://github.com/beanbeanjuice/cafeBot/commit/d18d568e107f30d1080d81aec39ac149d6c712a5))
+* **deps:** bump actions/dependency-review-action from 4 to 5 ([#842](https://github.com/beanbeanjuice/cafeBot/issues/842)) ([c3493f2](https://github.com/beanbeanjuice/cafeBot/commit/c3493f2801602a65427064246de00e28a39efc1f))
+* **deps:** bump actions/labeler from 6 to 7 ([#841](https://github.com/beanbeanjuice/cafeBot/issues/841)) ([a93c6c0](https://github.com/beanbeanjuice/cafeBot/commit/a93c6c07cce682229c416cf2b989fe31289bafc6))
+* **deps:** bump actions/setup-java from 5 to 6 ([#843](https://github.com/beanbeanjuice/cafeBot/issues/843)) ([6589aa4](https://github.com/beanbeanjuice/cafeBot/commit/6589aa4055a60e874b3b32eed4f66048ed49b351))
+* **deps:** bump googleapis/release-please-action from 4 to 5 ([#844](https://github.com/beanbeanjuice/cafeBot/issues/844)) ([8cc8a5b](https://github.com/beanbeanjuice/cafeBot/commit/8cc8a5baf26ceb50fd805ba7cc96d5d79a81699b))
+* **deps:** bump gradle-wrapper from 9.9.1 to 9.9.3 ([#835](https://github.com/beanbeanjuice/cafeBot/issues/835)) ([9bf31bd](https://github.com/beanbeanjuice/cafeBot/commit/9bf31bd04226c83945e516209eda9c1faa7c5386))
+* **deps:** bump org.mnode.ical4j:ical4j from 4.4.0 to 4.5.0 ([#836](https://github.com/beanbeanjuice/cafeBot/issues/836)) ([b430ac8](https://github.com/beanbeanjuice/cafeBot/commit/b430ac8a73e38af7364e4e06a429700b5403b715))
+
 ## [4.6.4](https://github.com/beanbeanjuice/cafeBot/compare/v4.6.3...v4.6.4) (2026-11-16)
 
 
